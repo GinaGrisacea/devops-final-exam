@@ -1,4 +1,4 @@
 * Ana Torres 
 
-Rol: Usuario con acceso por login 
+Rol: Usuario con acesso a login y dashboard
 Estado: Activo
