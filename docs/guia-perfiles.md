@@ -1,0 +1,4 @@
+* Nombre Apellido
+
+Rol: 
+Estado:
